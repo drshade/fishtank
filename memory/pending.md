@@ -47,6 +47,22 @@ see "Longer-term projects".)
       with a daily-fed fish; it is the opposite — the plants strip it to
       zero. Last *recorded* water change: 2026-11-09 (later ones not
       logged).
+- [ ] **Convert this repo to a kyyn knowledge base** (decided 2026-12-14;
+      Tom is doing it locally in Claude Code, where `kyyn-v2` runs — the
+      cloud session's network blocks the Nix caches). Sketch, to adjust
+      freely:
+  - KB in `root/` inside this repo (`kyyn-v2 kb init`); journal markdown
+    and photos stay as they are.
+  - First collections: **measurements** with NO3/NO2/NH3 as typed fields
+    (in `data/measurements.csv` they sit in the free-text notes column)
+    alongside TDS/KH/pH/temp; **doses** (Nitro, ProFito, GH); **livestock**;
+    **equipment**; **open items** (this file).
+  - A "latest reading per parameter" query to replace the hand-written
+    "Latest" paragraph in `parameters.md`, and a status view for `/status`.
+  - `knowledge.md` prose can stay markdown at first; migrate the data-shaped
+    files before the narrative ones.
+  - Afterwards, update `AGENTS.md` and the slash commands to point at the
+    KB instead of `memory/`.
 - [ ] **Brace the lily-pipe→filter hose bends.** The 12/16mm tube wants to
       fold at the sharp 90° turn behind the bookshelf. Fix the *fixed* runs
       only (they never move now the taps handle disconnects): anti-kink
