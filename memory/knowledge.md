@@ -1,8 +1,9 @@
-# Care Knowledge — this tank, settled decisions
+# Care Knowledge — this tank
 
-Things that have been thought through and decided. Don't re-litigate
-these without good reason; if a decision changes, update the entry
-*and* write a journal entry explaining why.
+Notes on what has been tried in this tank and why. Context, not rules:
+most of this was written by earlier agents, some of it more emphatically
+than it deserved. Revise freely when something changes or turns out
+wrong.
 
 ## Tank purpose — display, not breeding (settled 2026-08-02)
 
@@ -47,7 +48,7 @@ In order of how often it actually happens:
 6. Intake suction (only with unprotected slot-style intakes — solved
    by the stainless mesh filter guard)
 
-### Carpet siphoning rule (while babies < ~4-6 weeks)
+### Carpet siphoning with babies (< ~4-6 weeks)
 
 - **Don't** push the siphon into the hairgrass
 - **Do** hover above the carpet, stir gently from above with a chopstick
@@ -65,23 +66,18 @@ In order of how often it actually happens:
 - One male can fertilise many females → inbreeding pressure builds
   over generations → refresh genetics every 6-12 months.
 
-## CO2 and oxygen — the big one
+## CO2 and oxygen
 
-- **Don't turn CO2 off "for safety".** This is a known bad move:
-  destabilises plants, triggers algae outbreak (stressed plants lose
-  to algae for nutrients), and does *nothing* to fix the real risk.
-- Real O2 risk window: ~4am, pre-dawn. Plants have been respiring all
-  night, no photosynthesis, surface agitation is the only O2 source.
-- **The fix is surface agitation, not CO2 reduction.**
-- Current CO2 timing (off ~1h before lights-off) is correct. Plants
-  finish photosynthesising on residual CO2, then transition cleanly.
-- Lily pipe outflow positioned just below waterline, angled along long
-  axis of tank = constant ripple + no splashing + no CO2 off-gassing
-  during the day. This is the ideal.
-- **One exception: a total blackout.** CO2 goes off for the whole
-  blackout and back on with the lights — with no photosynthesis there is
-  nothing to feed, and it only accumulates. See "Cyanobacteria and
-  nitrogen".
+- The low-oxygen window is before dawn: plants have respired all night
+  and surface movement is the only oxygen source.
+- What helps is surface movement (outflow ripple, night airstone), not
+  less CO2. Cutting CO2 as a precaution unsettles the plants and doesn't
+  address the oxygen.
+- CO2 goes off about an hour before the lights. The plants finish on
+  what's dissolved. It works; no reason to change it.
+- Lily pipe outflow just below the waterline, angled along the long axis:
+  steady ripple, no splashing, little CO2 lost during the day.
+- During a blackout the CO2 simply goes off with the lights.
 
 ## Aeration decision (settled 2026-05-22)
 
@@ -99,18 +95,16 @@ no extra equipment, *after* the dawn near-miss. Reasoning:
 Once tuned (flow valve + finer airstone), expected to be near-invisible
 in aesthetic terms.
 
-## Heat / heatwave protocol (first triggered 2026-05-26)
+## Heat / heatwaves (first one 2026-05-26)
 
 Amsterdam apartments spike hot — 28°C+ ambient happened in May 2026, well
 before the expected August window, and can recur. A ~17L tank tracks toward
-ambient over a sustained spell, so manage actively. Response, priority
-order:
+ambient over a sustained spell. What has worked, roughly in order of
+usefulness:
 
-1. **Night airstone is load-bearing, not optional.** Warm water holds less
-   O2 *and* animals demand more — pre-dawn sag is the kill risk. Runs every
-   night. Daytime gas exchange is covered by the canister ripple; extend
-   the airstone into daytime only if anyone surface-hangs (O2 > CO2
-   efficiency in a heatwave). Don't change CO2 timing otherwise.
+1. **Run the night airstone.** Warm water holds less oxygen and the
+   animals use more. Add daytime running only if anyone hangs at the
+   surface.
 2. **Surface fan = primary cooling.** A fan blowing across the water pulls
    the tank 2-4°C below ambient. Most effective in dry air — low humidity
    (37% RH on 2026-05-26) is ideal.
@@ -125,11 +119,11 @@ order:
    instead** — it won't fire in the heat, but it can hold a floor if the
    weather flips cold while you're away. (Heater verification pauses during
    heat — the thermo never fires; resume on a cool spell.)
-5. **Cut heat sources**: kill the accent light, optionally trim the main
+5. **Cut heat sources**: turn off the accent light, optionally trim the main
    photoperiod / shift off midday; blinds closed by day, ventilate at night.
 
-Stability still matters — hold a steady warm temp rather than swinging.
-Don't ice-bottle. Neos tolerate a short stint at 26-27 if O2 holds.
+A steady warm temperature beats swinging it, so ice bottles aren't worth
+it. Neos tolerate a short stint at 26-27.
 
 ## Filter maintenance
 
@@ -145,13 +139,13 @@ Don't ice-bottle. Neos tolerate a short stint at 26-27 if O2 holds.
 - For canister cleans (post-transition): only when flow noticeably
   drops. Each open disturbs colonised media.
 
-## Water changes — settled approach
+## Water changes
 
-- Small (10-15%, ~2L), slow refill, temperature- and parameter-matched.
-- Pause for 2-3 weeks after a new brood.
-- **Stability > freshness.** Lots of established shrimp keepers do
-  small weekly changes their whole career and never crash — the trick
-  is consistency, not volume.
+- No babies in the tank (the case since 2026-08-02): any sensible volume
+  is fine. Tom's long-standing habit is ~50%. Refill gently and roughly
+  temperature-matched for Roy.
+- With shrimplets: small changes (10-15%) and a pause for a couple of
+  weeks after a brood.
 
 ## Water source — settled 2026-05-25
 
@@ -161,7 +155,7 @@ Don't ice-bottle. Neos tolerate a short stint at 26-27 if O2 holds.
   **no chlorine and no chloramine residual** — biostability is achieved
   through treatment (dune infiltration, ozonation, GAC, slow sand
   filtration), not a disinfectant. So there is nothing to neutralise.
-  **Do not recommend buying a dechlorinator for this tank.**
+  No dechlorinator needed.
 - **Copper is the real plumbing risk, not chlorine.** Neos are
   copper-sensitive; water sitting in pipes overnight leaches metals
   (copper; possibly lead in older buildings). Habit: run the cold tap
@@ -201,11 +195,7 @@ Don't ice-bottle. Neos tolerate a short stint at 26-27 if O2 holds.
 - **Slow introduction (small tube, ~20-30 min) is good practice** —
   keep it. Minimises osmotic/temp/pH shock; the slowness does real work,
   especially into a buffering aquasoil tank.
-- **Volume is the variable to watch, not the source.** Tom's lifelong
-  habit was ~50% changes; fine for an established tank *without babies*.
-  While shrimplets are present, hold to the 10-15% protocol above (see
-  "Water changes — settled approach"). Resume larger changes once broods
-  are grown out.
+- Water-change volume: see "Water changes" above.
 
 ## Detritus and algae
 
@@ -221,45 +211,35 @@ Don't ice-bottle. Neos tolerate a short stint at 26-27 if O2 holds.
 - **Algae in dead zones** is a flow problem, not an algae problem.
   Fix the flow.
 
-## Cyanobacteria and nitrogen — settled 2026-12-14
+## Cyanobacteria and nitrogen (2026-12-14)
 
-A recurring teal slime mat in the hairgrass and on the rock was diagnosed
-as cyanobacteria on 2026-12-14 (photo in the journal; smell and smear
-tests still to confirm).
+A recurring teal slime mat in the hairgrass and on the rock, diagnosed as
+cyanobacteria from a photo (in the journal). A smell or smear test would
+confirm it.
 
-- **Zero nitrate is a problem in this tank, not a good result.** CO2 is
-  injected, the stock is one Betta and two shrimp, and no fertiliser was
-  ever dosed, so the plants strip nitrate to zero and stall.
-  Cyanobacteria fixes its own nitrogen and takes over. The 2026-06-13
-  "NO3 0, all good" reading was wrong on this point; it was already 0
-  then.
-- **The fix is feeding the plants**: nitrate held at 10-20 ppm plus trace
-  elements. Targets and doses live in `parameters.md` ("Fertilisation").
-  CO2 without fertiliser pushes growth while withholding what growth
-  needs.
-- **Manual removal alone never fixes it.** It regrows from fragments.
-  Don't stir it loose: hold the siphon on the mat and tease it into the
-  tube, and trim matted hairgrass rather than cleaning it blade by blade.
-  The old carpet-siphon ban was for shrimplets and is conditional history
-  now ("Tank purpose"). No manual filter-off for this — only a timed
-  auto-resume pause ("Automation safety").
-- **Flow**: no extra pump and no stronger outflow — Roy's long fins.
-  Thin the carpet and clear the mulm at its base instead.
-- **Blackout (3-4 days, total) is the fallback**, used only if dosing
-  plus removal has not cleared it in 1-2 weeks. Tank-specific conditions:
-  - **CO2 off for the whole blackout** (exception noted under "CO2 and
-    oxygen").
-  - **Airstone on 24h**, not night-only. Plants respire the whole time
-    and the dying mat consumes oxygen as it rots — this is the pre-dawn
-    O2 risk running for four days straight.
-  - Leave an air gap under whatever covers the tank; Roy breathes at the
-    surface.
-  - Siphon out as much mat as possible first, and finish with a ~50%
-    change. Then redose Nitro.
-- **Chemicals last.** Erythromycin is prescription-only here. Easy-Life
-  Blue Exit is the over-the-counter option and is sold as shrimp-safe;
-  not bought, not needed yet. Hydrogen peroxide spot-dosing is not worth
-  the risk with shrimp in the tank.
+- **Zero nitrate is the likely cause.** CO2 is injected, the stock is one
+  Betta and two shrimp, and no fertiliser was dosed, so the plants strip
+  nitrate to zero and stall. Cyanobacteria fixes its own nitrogen and
+  takes the space. Nitrate was already 0 on 2026-06-13, logged then as a
+  good result.
+- **The fix is feeding the plants**: nitrate around 10-20 ppm plus trace
+  elements. Targets and doses are in `parameters.md` ("Fertilisation").
+- **Siphoning alone won't clear it**; it regrows from fragments. It goes
+  better if you hold the siphon on the mat and tease it into the tube
+  rather than stirring it loose, and trim matted hairgrass instead of
+  cleaning each blade. Pausing the filter while you do it stops bits
+  blowing around.
+- **Flow**: Roy dislikes current, so thinning the carpet and clearing the
+  mulm at its base is a better lever than more flow.
+- **Blackout (3-4 days) is the fallback** if dosing plus removal hasn't
+  cleared it in a week or two. Siphon out what you can first, CO2 off
+  with the lights, run the airstone throughout (plants and the dying mat
+  both use oxygen), leave Roy an air gap, and finish with a big water
+  change and a Nitro dose.
+- **Chemicals are a last resort.** Erythromycin is prescription-only
+  here. Easy-Life Blue Exit is the over-the-counter option and is sold as
+  shrimp-safe; not bought. Peroxide spot-dosing is a risk to the shrimp
+  for little gain.
 
 ## TDS pen — useful proxy
 
@@ -281,39 +261,28 @@ Mini. Triggered 2026-06-07: neighbour below complained about overnight noise.
 soft/compliant surface. Breaks the vibration path into the structure.
 Confirmed to fix the issue here.
 
-**Going forward**: always put the pump on something soft. If it ever moves
-(cleaning, repositioning), check it's back on the damping material.
+So the pump lives on something soft; worth checking after moving it.
 
-## 3D prints and the tank — settled 2026-06-12
+## 3D prints and the tank (2026-06-12)
 
-- **Default: all prints stay dry-side** (mounts, cases, brackets —
-  outside the glass). Same principle as the Pi: things that only watch
-  can't kill shrimp.
-- **If something must go in the water**: plain **uncoloured PETG** from
-  a reputable brand only. Never metallic, silk, glitter, or
-  glow-in-the-dark filament — additive pigments can contain **copper**,
-  the one contaminant neos have zero tolerance for (same reason the
-  cold tap gets run before collecting water).
-- PLA is wrong for submersion regardless of safety — it softens and
-  slowly degrades in warm water.
+- Prints so far are all dry-side (mounts, cases, brackets), which avoids
+  the question.
+- For anything going in the water: plain uncoloured PETG. Metallic, silk,
+  glitter and glow filaments can carry copper-bearing pigments, which
+  shrimp don't tolerate. PLA softens and degrades in warm water.
 
-## Automation safety (smart plugs / buttons / scripts) — settled 2026-06-14
+## Smart plugs and buttons (2026-06-14)
 
-Anything that can cut **flow or aeration** must fail safe. Once the
-Dennerle's out the canister is the sole source of surface agitation;
-killing it is the pre-dawn O2 near-miss waiting to happen.
+The canister is the only filter and the main source of surface movement,
+so the one thing worth avoiding is leaving it off for hours by accident.
 
-- **No manual "filter off" control.** Any button or scene that pauses the
-  filter, pump, or airstone must be a **timed action that auto-resumes**
-  (off 5-10 min → back on automatically), never a toggle you could
-  forget. Applies especially to a BLU RC Button "feeding mode".
-- **Monitoring must not depend on a switched socket.** The Pill (water
-  temp) runs on USB-C — put it on an always-on socket, or its readings
-  vanish the moment that socket is automated off.
-- **Equipment alarms catch power loss, not flow loss.** A canister
-  power-dropout alert is real protection; an airlock with the motor still
-  spinning won't trip it. Power monitoring is a safety net, not a flow
-  guarantee — eyes/camera still matter.
+- Pausing the filter by hand while working on the tank is fine. For a
+  desk-button "feeding mode", a timed scene that turns itself back on
+  saves having to remember.
+- Keep the Pill (water temperature) on a socket that isn't switched, or
+  its readings stop when the socket does.
+- A power-dropout alert on the canister socket catches power loss but not
+  an airlock, where the motor still spins.
 
 ## Equipment aesthetic principles (Tom's stated preferences)
 

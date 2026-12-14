@@ -73,7 +73,7 @@ kept as spares, not binned.
   429→357 with no issue). Re-tighten only if a female is berried again;
   temp-match matters more now with a Betta in.
 - **Tetra AirSilent Mini noise / bubble quality** — Tom's call whether
-  the throttled setup is tolerable long-term. Pump must stay on its
+  the throttled setup is tolerable long-term. The pump sits on a
   towel (see `knowledge.md` "Air pump placement").
 
 ## Longer-term projects

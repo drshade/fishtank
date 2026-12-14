@@ -6,8 +6,8 @@ Run a consistency sweep. Read all of `memory/`, `README.md`, and the
 last 3 journal weeks, then check:
 
 1. **Cross-file drift** — the same fact stated in two places, possibly
-   differently. Pick the fact's natural home (see "One fact, one home"
-   in `AGENTS.md`), keep it there, replace other statements with a
+   differently. Pick the fact's natural home (see "Keeping notes" in
+   `AGENTS.md`), keep it there, replace other statements with a
    pointer.
 2. **Stale pending items** — completed or overtaken items in
    `pending.md` → delete (the journal records completions). Date-gated

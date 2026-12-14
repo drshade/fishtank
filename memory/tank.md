@@ -30,7 +30,7 @@
 ## CO2
 - Chihiros CO2 system with glass diffuser
 - 4/6mm silicone tubing
-- Cuts off ~1 hour before lights-off (correct, do not change)
+- Cuts off ~1 hour before lights-off (works well)
 - Spare ceramic CO2 diffuser available (unused — pore size too fine for
   the air pump to drive)
 
@@ -60,8 +60,8 @@
 
 ## Filter — old Dennerle (removed 2026-06-14)
 - Pulled 2026-06-14 after ~3 weeks parallel-running; **the canister is now
-  the sole filter** (and sole surface agitation — night airstone is now
-  load-bearing, see `knowledge.md` automation safety).
+  the sole filter** and the main surface movement; the night airstone
+  backs it up.
 - Ammonia precondition was met 2026-06-13 (zero) with *both* running, which
   proved the system, not canister-solo — so canister-solo load is being
   verified by **daily ammonia tests for 3-4 days** (see `pending.md`).
@@ -111,14 +111,14 @@ Tetra AirSilent Mini pump
 All Shelly-native, one app, no Home Assistant. Ordered 2026-06-14, installed
 2026-06-25. Active temperature monitoring of **both room and tank** now live.
 - **The Pill + DS18B20 waterproof probe** — water temp. USB-C powered on an
-  **always-on socket** (never switched, else monitoring dies silently).
+  socket that isn't switched, so readings don't drop out.
 - **BLU H&T Display** — ambient air temp/humidity + light + e-ink readout.
 - **Flood S Gen4** — leak sensor on the cabinet floor under the canister.
   Re-check placement after every maintenance disconnect.
 - **BLU RC Button 4 ZB** — 4-button desk remote, paired Bluetooth mode
   (strips are the gateway). Currently used to **manually toggle the lights**.
-  Any flow/aeration-cutting action must be a timed auto-resume scene only —
-  see `knowledge.md` "Automation safety".
+  A filter-pause button would be best as a timed scene — see
+  `knowledge.md` "Smart plugs and buttons".
 - Still to build (not hardware): Shelly Script power-dropout / stuck-heater
   alarms and automated log extraction — see `pending.md` longer-term.
 

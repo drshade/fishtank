@@ -11,8 +11,8 @@ Log this for today: $ARGUMENTS
    if missing). Add a `##` section to today's file (create if missing),
    following the structure in `journal/README.md`.
 3. Decide which `memory/` files change using the "When to write" table
-   in `AGENTS.md`. One fact, one home — update the fact's home file,
-   don't restate it elsewhere.
+   in `AGENTS.md`. Update the fact in its home file rather than
+   restating it elsewhere.
 4. Cross-reference every memory update at the end of the journal
    section: `→ updated memory/<file>.md (<section>)`.
 5. If photos were attached, process and save them per the photo
@@ -20,5 +20,5 @@ Log this for today: $ARGUMENTS
    JPEG q82), and reference them inline from the entry.
 6. Commit — short imperative summary line — and push.
 
-If the event changes a settled rule in `knowledge.md`, update the rule
-and call that out explicitly in your reply.
+If the event changes something in `knowledge.md`, update it and mention
+that in your reply.
