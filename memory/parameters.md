@@ -18,11 +18,10 @@ Full append-only log: [`data/measurements.csv`](../data/measurements.csv)
 (`date,tds_ppm,gh,kh,ph,temp_c,notes`). New reading → append a CSV row,
 then refresh the latest-reading line below.
 
-**Latest**: 2026-12-14 — **NO3 0 (provisional), NO2 0, NH3 ~0.** First
-test since 2026-06-28. Nitrate was clear at 5 min of its 15 min
-development; the full read was not reported. Biofilter fine; nitrogen is
-the problem (see Targets). Nitro dosing started right after this test.
-TDS, pH and KH were not measured.
+**Latest**: 2026-12-14 — **NO3 0, NO2 0, NH3 ~0.** First test since
+2026-06-28. Nitrate stayed clear at the full 15 min. Biofilter fine;
+nitrogen is the problem (see Targets). First Nitro dose (1 ml, ≈ +6 ppm)
+went in right after this test. TDS, pH and KH were not measured.
 
 **Last solid numbers for the rest (all June 2026 — stale, retest due, see
 `pending.md`):** TDS — tap 274, tank 357 after the 2026-06-28 change
