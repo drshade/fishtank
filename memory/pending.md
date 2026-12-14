@@ -5,6 +5,21 @@ the journal records the completion.
 
 ## Active now
 
+- [ ] **Cyanobacteria — nitrogen fix in progress (started 2026-12-14).**
+      Reasoning in `knowledge.md` "Cyanobacteria and nitrogen"; doses in
+      `parameters.md` "Fertilisation".
+  - [ ] Confirm the 2026-12-14 NO3 read at the full 15 min, and how much
+        Nitro actually went in (advised 1 ml).
+  - [ ] **Retest NO3 daily from 2026-12-15** for a few days; redose 1 ml
+        whenever it is back near zero. Log each reading.
+  - [ ] Start ProFito at 0.5 ml/week.
+  - [ ] Smell test + finger-smear test on a clump, and note **where in
+        the tank** the mat grows.
+  - [ ] Siphon the mat out properly (no stirring) and trim the matted
+        hairgrass; clear the mulm at the carpet base.
+  - [ ] **Buy a phosphate test.** If PO4 reads ~0, add Easy-Life Fosfo.
+  - [ ] **Review ~2026-12-28**: if the mat is still returning, run the
+        blackout.
 - [ ] **GH test — DEMOTED to nice-to-have (2026-08-02).** Was
       breeding-critical; breeding is shelved, so this only serves the
       nerite shell-erosion question now. If bothered: fresh test (API GH,
@@ -24,13 +39,14 @@ see "Longer-term projects".)
 
 ## Open jobs
 
-- [ ] **Water tests — baseline due Thu 2026-11-13**, then a second set
-      right before the next water change. Nothing has been tested since
-      2026-06-28 and Roy (fed daily) arrived in between. Full set both
-      times: TDS tank + tap, pH, KH, NH3, NO2, **NO3** (the one that now
-      matters — between-change nitrate drift tells you if the change
-      cadence keeps up with a fed fish). Log rows to `measurements.csv`.
-      GH still untestable (dead reagent). Last change: 2026-11-09.
+- [ ] **Water tests — rest of the baseline still due** (it was set for
+      2026-11-13 and never run). NH3, NO2 and NO3 were done 2026-12-14
+      (see `parameters.md` "Latest"). Still untested since June: **TDS
+      tank + tap, pH, KH**. Log rows to `measurements.csv`. GH still
+      untestable (dead reagent). The original worry was nitrate climbing
+      with a daily-fed fish; it is the opposite — the plants strip it to
+      zero. Last *recorded* water change: 2026-11-09 (later ones not
+      logged).
 - [ ] **Brace the lily-pipe→filter hose bends.** The 12/16mm tube wants to
       fold at the sharp 90° turn behind the bookshelf. Fix the *fixed* runs
       only (they never move now the taps handle disconnects): anti-kink

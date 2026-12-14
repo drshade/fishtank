@@ -78,6 +78,10 @@ In order of how often it actually happens:
 - Lily pipe outflow positioned just below waterline, angled along long
   axis of tank = constant ripple + no splashing + no CO2 off-gassing
   during the day. This is the ideal.
+- **One exception: a total blackout.** CO2 goes off for the whole
+  blackout and back on with the lights — with no photosynthesis there is
+  nothing to feed, and it only accumulates. See "Cyanobacteria and
+  nitrogen".
 
 ## Aeration decision (settled 2026-05-22)
 
@@ -207,16 +211,55 @@ Don't ice-bottle. Neos tolerate a short stint at 26-27 if O2 holds.
 
 - **Biofilm on glass/rocks** = shrimp food, mostly leave it alone.
 - **Wispy "spider web" stuff** that breaks into dust: detritus +
-  bacterial biofilm webs. Looks alarming, isn't. Will dissipate when
-  flow reaches that area (canister intake placement will fix the
-  front-right dead corner).
+  bacterial biofilm webs. Looks alarming, isn't. Dissipates when flow
+  reaches that area.
 - **Smell test**:
-  - Musty / swampy = cyanobacteria (BGA) — treat carefully, antibiotics
-    risky with shrimplets, blackout + flow fix is safer
+  - Musty / swampy = cyanobacteria (BGA) — see "Cyanobacteria and
+    nitrogen" below
   - Rotten egg / sulfur = anaerobic substrate pocket — gentle stir
   - Neutral / earthy / sand-bark = normal mulm + biofilm, no action
 - **Algae in dead zones** is a flow problem, not an algae problem.
   Fix the flow.
+
+## Cyanobacteria and nitrogen — settled 2026-12-14
+
+A recurring teal slime mat in the hairgrass and on the rock was diagnosed
+as cyanobacteria on 2026-12-14 (photo in the journal; smell and smear
+tests still to confirm).
+
+- **Zero nitrate is a problem in this tank, not a good result.** CO2 is
+  injected, the stock is one Betta and two shrimp, and no fertiliser was
+  ever dosed, so the plants strip nitrate to zero and stall.
+  Cyanobacteria fixes its own nitrogen and takes over. The 2026-06-13
+  "NO3 0, all good" reading was wrong on this point; it was already 0
+  then.
+- **The fix is feeding the plants**: nitrate held at 10-20 ppm plus trace
+  elements. Targets and doses live in `parameters.md` ("Fertilisation").
+  CO2 without fertiliser pushes growth while withholding what growth
+  needs.
+- **Manual removal alone never fixes it.** It regrows from fragments.
+  Don't stir it loose: hold the siphon on the mat and tease it into the
+  tube, and trim matted hairgrass rather than cleaning it blade by blade.
+  The old carpet-siphon ban was for shrimplets and is conditional history
+  now ("Tank purpose"). No manual filter-off for this — only a timed
+  auto-resume pause ("Automation safety").
+- **Flow**: no extra pump and no stronger outflow — Roy's long fins.
+  Thin the carpet and clear the mulm at its base instead.
+- **Blackout (3-4 days, total) is the fallback**, used only if dosing
+  plus removal has not cleared it in 1-2 weeks. Tank-specific conditions:
+  - **CO2 off for the whole blackout** (exception noted under "CO2 and
+    oxygen").
+  - **Airstone on 24h**, not night-only. Plants respire the whole time
+    and the dying mat consumes oxygen as it rots — this is the pre-dawn
+    O2 risk running for four days straight.
+  - Leave an air gap under whatever covers the tank; Roy breathes at the
+    surface.
+  - Siphon out as much mat as possible first, and finish with a ~50%
+    change. Then redose Nitro.
+- **Chemicals last.** Erythromycin is prescription-only here. Easy-Life
+  Blue Exit is the over-the-counter option and is sold as shrimp-safe;
+  not bought, not needed yet. Hydrogen peroxide spot-dosing is not worth
+  the risk with shrimp in the tank.
 
 ## TDS pen — useful proxy
 

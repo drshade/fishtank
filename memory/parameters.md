@@ -9,6 +9,8 @@
 | TDS | tank ~290-330 on tap (150-250 is RO-only) | **Tank 429 (2026-06-28, +35 in 3 days, heatwave evaporation; water change due); tap 274 (2026-06-15).** Trajectory 494→400→462(+GH dose)→360→394→**429**. 150-250 is unreachable on tap (274 floor) — that figure assumes RO. On tap the realistic home is ~290-330; drifts up from top-offs between changes. Largely carbonate (KH 11 ≈ 195 ppm) + Na/other ions. **Don't crash it with big changes** while a berried female is carrying. Decision tap-vs-RO pending — see `knowledge.md`. |
 | pH | Stable > exact | **Measured 7.5 (2026-06-13) — alkaline; the soil's acid buffering is spent.** Consistency matters more than the number. |
 | Temperature | **25°C** (Betta; neos fine to 26) | **Holding a static 25°C for months (confirmed 2026-11-10)** on the Oase thermo alone — Shelly Pill probe, water + room, see `tank.md`. Only excursions: August 2026 heatwaves, peaked ~27°C (2026-06-28 heatwave hit 27.7°C). Fan is the lever in heat. Warm water = less O2, so night airstone is load-bearing. |
+| NO3 | **10-20 ppm** (CO2 tank) | **0 on 2026-12-14** and 0 on 2026-06-13. Zero is a deficiency here, not a good result — see `knowledge.md` "Cyanobacteria and nitrogen". Held up by dosing, see "Fertilisation" below. |
+| PO4 | ~0.5-1 ppm | **Untested — no kit.** Neither fertiliser on hand adds phosphate; test before dosing any (see `pending.md`). |
 
 ## Measurements
 
@@ -16,21 +18,22 @@ Full append-only log: [`data/measurements.csv`](../data/measurements.csv)
 (`date,tds_ppm,gh,kh,ph,temp_c,notes`). New reading → append a CSV row,
 then refresh the latest-reading line below.
 
-**Latest**: 2026-06-28 — **TDS 357** after a water change (429 → 357 vs tap
-274 ≈ a **~46% swap** — large, but no babies in tank now so no crash risk;
-slow-dripped + temp-matched). Lands just above the ~290-330 home, good
-direction. Tank 27.7°C (room 28.1°C/53% RH). **Brood-3 female still berried** —
-watch her a day or two for any dropped eggs after the 72 ppm swing, though the
-slow drip + hard (GH-bearing) tap kept the hardness change gentle.
+**Latest**: 2026-12-14 — **NO3 0 (provisional), NO2 0, NH3 ~0.** First
+test since 2026-06-28. Nitrate was clear at 5 min of its 15 min
+development; the full read was not reported. Biofilter fine; nitrogen is
+the problem (see Targets). Nitro dosing started right after this test.
+TDS, pH and KH were not measured.
+
+**Last solid numbers for the rest (all June 2026 — stale, retest due, see
+`pending.md`):** TDS — tap 274, tank 357 after the 2026-06-28 change
+(494→400→462→360→394→429→**357**). KH — tank 11, tap 7. pH 7.5.
+
 **⚠ GH unmeasured — no valid reading exists.** The old Tetra-kit attempts
 (tank, tap) were method errors *and* the reagent has since died — discard them
 entirely. **The tap is NOT GH 0** (that was a bad reading, now voided);
 Amsterdam tap carries meaningful hardness. Real GH for both tank and tap is
 unknown until a fresh test (see `pending.md`). Don't build reasoning on the
-old numbers. **Solid numbers:** TDS — tap 274, tank
-494→400(43% change 06-15)→462(+1g GH dose 06-16)→360(large change 06-19)→394(2026-06-25)→**429**(2026-06-28).
-KH — tank 11, tap 7. pH 7.5. NH3 ~0 on canister-solo (Dennerle out
-2026-06-14). NO2/NO3 0 (2026-06-13).
+old numbers.
 
 _Calibration: to trust absolute temp, dunk the thermometer in well-stirred
 ice water (= 0°C exactly) and note the offset; subtract it from tank
@@ -52,22 +55,40 @@ readings._
   the strong outflow current** (away from the carpet) — a slurry settles too
   fast in the jug to dose evenly. First dose 1g on 2026-06-16.
 
-## Water change protocol (current — no babies *right now*; brood-3 berried, release imminent)
+## Fertilisation (started 2026-12-14)
 
-- **Volume**: with no babies, larger changes are safe again — TDS self-limits
-  at the 274 tap floor (even ~50% lands ~350, can't crash it; a ~46% change
-  on 2026-06-28 took 429→357 fine). **But** keep them gentle while the female
-  is berried, and note brood 3 releases ~early July → the small-change +
-  no-carpet-siphon regime returns the moment it does.
+The tank ran CO2 with no fertiliser until 2026-12-14. Why it now gets
+dosed: `knowledge.md` "Cyanobacteria and nitrogen". Volumes assume ~17L
+of actual water.
+
+- **Easy-Life Nitro** (nitrate + potassium, phosphate-free). Label:
+  10 ml per 500 L = +2 ppm NO3 and +1.3 ppm K. **1 ml ≈ +6 ppm NO3** here
+  (≈ +4 ppm K). Start-up: 1 ml, retest NO3 next day, redose 1 ml whenever
+  it is back near zero. Steady state: hold 10-20 ppm, test weekly, top up
+  after each water change. Expect 1 ml two or three times a week with CO2
+  running; let the test set the rate, not the calendar.
+- **Easy-Life ProFito** (trace elements + iron, no nitrate or phosphate;
+  label says crustacean-safe). Full dose 10 ml per 100 L weekly =
+  **~1.7 ml/week**. Start at 0.5 ml/week, reach full dose within a couple
+  of weeks.
+- **Phosphate**: not dosed. Test first (see Targets).
+- Both nudge TDS up a little. That is expected and is not a water-change
+  trigger.
+
+## Water change protocol (current — display tank, no babies, no berried female)
+
+- **Volume**: unconstrained — TDS self-limits at the 274 tap floor (even
+  ~50% lands ~350, can't crash it; a ~46% change on 2026-06-28 took 429→357
+  fine). The small-change regime returns only if a berried female ever
+  matters again (`knowledge.md` "Tank purpose").
 - **Refill**: slow drip / gentle stream over 5-10 min
 - **Temperature**: match within 1°C (Tom always does)
 - **Parameters**: tap is hard + buffered, so a change brings in GH/KH and
-  drifts TDS toward the 274 floor — no need to pre-match; just don't swing
-  hardness hard while berried
+  drifts TDS toward the 274 floor — no need to pre-match
 - **Frequency**: light weekly maintenance OK
-- **Carpet siphoning**: technically OK now no babies are in the carpet, but
-  brood 3 is days away — not worth a deep carpet clean now. Inspect any siphon
-  output in case the female sheds eggs.
+- **Carpet siphoning**: allowed, and currently wanted — it is how the
+  cyanobacteria mat comes out (method in `knowledge.md` "Cyanobacteria and
+  nitrogen"). Redose Nitro after each change (see "Fertilisation").
 
 ## TDS / GH dynamics in shrimp tanks
 

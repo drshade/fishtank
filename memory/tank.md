@@ -13,8 +13,10 @@
 - Lava rocks as hardscape
 
 ## Plants
-- Hairgrass carpet (dense — primary shrimplet hiding spot, do not siphon
-  into it while babies are small)
+- Hairgrass carpet (dense). **Carrying a recurring cyanobacteria mat as
+  of 2026-12-14** — location in the tank not recorded yet; see
+  `knowledge.md` "Cyanobacteria and nitrogen". (Shrimplet hiding spot if
+  babies ever return — no carpet siphoning then.)
 - **Sword plant REMOVED 2026-08-02** — had overgrown the tank. Uprooting it
   disturbed the Amazonia; shrimp were parked in Michelle's tank for a few
   days while it settles (see `pending.md`). Cover is reduced until other
@@ -128,11 +130,11 @@ All Shelly-native, one app, no Home Assistant. Ordered 2026-06-14, installed
   CO2 and front-right dead corner)
 - **Front-right corner — dead zone RESOLVED 2026-06-15.** The back-centred
   canister flow (now sole filter) reaches it; it no longer accumulates
-  detritus. Only a thin mulm layer remains around the hairgrass base, left
-  deliberately (baby food, ammonia 0). The planned front-right inflow
-  reposition is dropped — back-centred is preferred and works. To clear the
-  base film if wanted: gentle stir above the carpet, let the filter polish
-  it (mesh guard protects the babies); don't siphon into the carpet.
+  detritus. The thin mulm layer around the hairgrass base was left
+  deliberately as baby food; with no babies (breeding shelved) it is now
+  just fuel for the cyanobacteria mat and should be siphoned out — see
+  `knowledge.md` "Cyanobacteria and nitrogen". The planned front-right
+  inflow reposition is dropped — back-centred is preferred and works.
 
 ## Not in the tank, deliberately decided against
 - Sponge filter as primary — discussed and rejected; canister + sponged
