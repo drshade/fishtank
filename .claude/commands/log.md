@@ -10,7 +10,7 @@ Log this for today: $ARGUMENTS
 2. Today = `date +%F`; week folder = `journal/$(date +%G-W%V)/` (create
    if missing). Add a `##` section to today's file (create if missing),
    following the structure in `journal/README.md`.
-3. Decide which `memory/` files change using the "When to write" table
+3. Decide which `memory/` files change using the "Keeping notes" table
    in `AGENTS.md`. Update the fact in its home file rather than
    restating it elsewhere.
 4. Cross-reference every memory update at the end of the journal
