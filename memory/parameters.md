@@ -18,10 +18,11 @@ Full append-only log: [`data/measurements.csv`](../data/measurements.csv)
 (`date,tds_ppm,gh,kh,ph,temp_c,notes`). New reading → append a CSV row,
 then refresh the latest-reading line below.
 
-**Latest**: 2026-12-14 — **NO3 0, NO2 0, NH3 ~0.** First test since
-2026-06-28. Nitrate stayed clear at the full 15 min. Biofilter fine;
-nitrogen is the problem (see Targets). First Nitro dose (1 ml, ≈ +6 ppm)
-went in right after this test. TDS, pH and KH were not measured.
+**Latest**: 2026-12-15 — **NO3 near zero** (faintest pink, ~1-2 ppm at
+most), about 21.5h after the first 1 ml Nitro dose (≈ +6 ppm). The tank
+took up nearly all of it in under a day. Previous: 2026-12-14 — NO3 0,
+NO2 0, NH3 ~0 (first test since 2026-06-28). TDS, pH and KH not measured
+since June.
 
 **Last solid numbers for the rest (all June 2026 — stale, retest due, see
 `pending.md`):** TDS — tap 274, tank 357 after the 2026-06-28 change
@@ -62,8 +63,9 @@ of actual water.
 
 - **Easy-Life Nitro** (nitrate + potassium, phosphate-free). Label:
   10 ml per 500 L = +2 ppm NO3 and +1.3 ppm K. **1 ml ≈ +6 ppm NO3** here
-  (≈ +4 ppm K). Start-up: 1 ml, retest NO3 next day, redose 1 ml whenever
-  it is back near zero. Steady state: hold 10-20 ppm, test weekly, top up
+  (≈ +4 ppm K). Start-up: 1 ml on 2026-12-14 was gone within a day, so
+  the step went up to 2 ml (≈ +12 ppm) from 2026-12-15; retest daily
+  until a reading holds above ~5 ppm overnight. Steady state: hold 10-20 ppm, test weekly, top up
   after each water change. Expect 1 ml two or three times a week with CO2
   running; let the test set the rate, not the calendar.
 - **Easy-Life ProFito** (trace elements + iron, no nitrate or phosphate;
