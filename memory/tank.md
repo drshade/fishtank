@@ -13,8 +13,9 @@
 - Lava rocks as hardscape
 
 ## Plants
-- Hairgrass carpet (dense). **Carrying a recurring cyanobacteria mat as
-  of 2026-12-14** — location in the tank not recorded yet; see
+- Hairgrass carpet (dense). **Recurring cyanobacteria mat diagnosed
+  2026-12-14; all visible growth siphoned out 2026-12-16** — location in
+  the tank not recorded; see
   `knowledge.md` "Cyanobacteria and nitrogen". (Shrimplet hiding spot if
   babies ever return — no carpet siphoning then.)
 - **Sword plant REMOVED 2026-08-02** — had overgrown the tank. Uprooting it

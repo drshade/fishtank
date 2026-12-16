@@ -14,8 +14,9 @@ the journal records the completion.
         day from 2026-12-17. Aim to sit at 10-20. Log each reading.
   - [ ] Smell test + finger-smear test on a clump, and note **where in
         the tank** the mat grows.
-  - [ ] Siphon the mat out properly (no stirring) and trim the matted
-        hairgrass; clear the mulm at the carpet base.
+  - [ ] **Watch for regrowth.** All visible sludge was siphoned out
+        2026-12-16, so anything that appears is new. Note when and where
+        it first shows; a photo helps.
   - [ ] **Buy a phosphate test.** If PO4 reads ~0, add Easy-Life Fosfo.
   - [ ] **Review ~2026-12-28**: if the mat is still returning, run the
         blackout.
