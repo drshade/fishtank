@@ -23,6 +23,9 @@
   disturbed the Amazonia; shrimp were parked in Michelle's tank for a few
   days while it settles (see `pending.md`). Cover is reduced until other
   growth fills in.
+- A large plant with long red-green strap leaves at the back, its leaves
+  lying across much of the surface (photo 2026-12-16). Species not
+  recorded.
 - Other planted growth
 
 ## Lighting
@@ -46,12 +49,11 @@
     media colonising from scratch off the tank's bacterial reservoir.
     Dennerle removal is **ammonia-test-gated, not calendar-gated** (see
     journal 2026-05-26).
-  - **Glass lily pipes** (GreenWorks 13mm inflow + outflow), **back wall,
-    ~centred — Tom's settled preferred position** (moved there gradually
-    over time, confirmed permanent 2026-06-15). Stainless Filter Guard slid
-    up to fully cover the inflow holes (baby-safe). The back-centred flow
-    alone cleared the front-right dead corner, so the old plan to move the
-    inflow into that corner is dropped.
+  - **Glass lily pipes** (GreenWorks 13mm inflow + outflow), **both at the
+    back right** as of 2026-12-16 (photo in the journal; earlier notes had
+    them centred on the back wall). The outflow points slightly towards
+    the glass, so it has little throw across the tank, and the inflow
+    sits right beside it. Stainless Filter Guard on the inflow.
   - **Eheim Double Taps ×2 installed** on both lines between filter and
     lily pipes (confirmed 2026-06-15) — shut both to isolate each end, then
     click-disconnect to drop the canister for service without draining
@@ -130,13 +132,15 @@ All Shelly-native, one app, no Home Assistant. Ordered 2026-06-14, installed
 - CO2 diffuser: back-right corner (hidden behind plants)
 - **Airstone 1**: right-side wall, halfway along (between back-right
   CO2 and front-right dead corner)
-- **Front-right corner — dead zone RESOLVED 2026-06-15.** The back-centred
-  canister flow (now sole filter) reaches it; it no longer accumulates
-  detritus. The thin mulm layer around the hairgrass base was left
-  deliberately as baby food; with no babies (breeding shelved) it is now
-  just fuel for the cyanobacteria mat and should be siphoned out — see
-  `knowledge.md` "Cyanobacteria and nitrogen". The planned front-right
-  inflow reposition is dropped — back-centred is preferred and works.
+- **Flow as of 2026-12-16**: outflow and inflow both back right, outflow
+  aimed slightly at the glass (see Filter). Water probably short-circuits
+  from one pipe to the other, leaving the rest of the tank calm. The two
+  cyanobacteria spots (see Plants) are the likely settling points.
+  Suggested, not yet done: turn the outflow to point left along the back
+  wall so the water has to travel round the tank to get back to the
+  inflow.
+- The front-right corner was a dead zone in May-June 2026 and was logged
+  as resolved on 2026-06-15 with the pipes centred on the back wall.
 
 ## Not in the tank, deliberately decided against
 - Sponge filter as primary — discussed and rejected; canister + sponged
