@@ -8,9 +8,9 @@ the journal records the completion.
 - [ ] **Cyanobacteria — nitrogen fix in progress (started 2026-12-14).**
       Reasoning in `knowledge.md` "Cyanobacteria and nitrogen"; doses in
       `parameters.md` "Fertilisation".
-  - [ ] **Retest NO3 daily** until a reading holds above ~5 ppm
-        overnight (2026-12-15: near zero a day after 1 ml, so 2 ml
-        went in at ~18:18). Next test 2026-12-16. Log each reading.
+  - [ ] **Keep testing NO3 daily for a few more days** to pin down the
+        maintenance dose (2026-12-16: ~5 ppm a day after 2 ml; uptake
+        ~6-8 ppm/day). Aim to sit at 10-20. Log each reading.
   - [ ] Start ProFito at 0.5 ml/week.
   - [ ] Smell test + finger-smear test on a clump, and note **where in
         the tank** the mat grows.

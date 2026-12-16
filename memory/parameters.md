@@ -18,10 +18,10 @@ Full append-only log: [`data/measurements.csv`](../data/measurements.csv)
 (`date,tds_ppm,gh,kh,ph,temp_c,notes`). New reading → append a CSV row,
 then refresh the latest-reading line below.
 
-**Latest**: 2026-12-15 — **NO3 near zero** (faintest pink, ~1-2 ppm at
-most), about 21.5h after the first 1 ml Nitro dose (≈ +6 ppm). The tank
-took up nearly all of it in under a day. Previous: 2026-12-14 — NO3 0,
-NO2 0, NH3 ~0 (first test since 2026-06-28). TDS, pH and KH not measured
+**Latest**: 2026-12-16 — **NO3 ~5 ppm** (about halfway between the 0 and
+10 steps), a day after a 2 ml Nitro dose. First reading to hold above
+zero overnight. Trend: 0 (2026-12-14) → ~1-2 (2026-12-15) → ~5
+(2026-12-16). NO2 0 and NH3 ~0 on 2026-12-14. TDS, pH and KH not measured
 since June.
 
 **Last solid numbers for the rest (all June 2026 — stale, retest due, see
@@ -63,9 +63,10 @@ of actual water.
 
 - **Easy-Life Nitro** (nitrate + potassium, phosphate-free). Label:
   10 ml per 500 L = +2 ppm NO3 and +1.3 ppm K. **1 ml ≈ +6 ppm NO3** here
-  (≈ +4 ppm K). Start-up: 1 ml on 2026-12-14 was gone within a day, so
-  the step went up to 2 ml (≈ +12 ppm) from 2026-12-15; retest daily
-  until a reading holds above ~5 ppm overnight. Steady state: hold 10-20 ppm, test weekly, top up
+  (≈ +4 ppm K). Start-up (2026-12-14 to 16): 1 ml was gone within a day; 2 ml
+  left ~5 ppm a day later. **Uptake is roughly 6-8 ppm a day**, i.e.
+  about 1 ml/day just to stand still (rough — the kit is coarse and
+  uptake should ease as the plants catch up). Steady state: hold 10-20 ppm, test weekly, top up
   after each water change. Expect 1 ml two or three times a week with CO2
   running; let the test set the rate, not the calendar.
 - **Easy-Life ProFito** (trace elements + iron, no nitrate or phosphate;
