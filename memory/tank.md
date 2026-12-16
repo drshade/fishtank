@@ -50,10 +50,12 @@
     Dennerle removal is **ammonia-test-gated, not calendar-gated** (see
     journal 2026-05-26).
   - **Glass lily pipes** (GreenWorks 13mm inflow + outflow), **both at the
-    back right** as of 2026-12-16 (photo in the journal; earlier notes had
-    them centred on the back wall). The outflow points slightly towards
-    the glass, so it has little throw across the tank, and the inflow
-    sits right beside it. Stainless Filter Guard on the inflow.
+    back right** (photo 2026-12-16 in the journal; earlier notes had them
+    centred on the back wall). **Outflow re-aimed 2026-12-16 to point
+    left, diagonally across the tank**; before that it pointed slightly
+    at the nearby glass. Pointing left along the back wall isn't
+    possible. The inflow sits beside the outflow. Stainless Filter Guard
+    on the inflow.
   - **Eheim Double Taps ×2 installed** on both lines between filter and
     lily pipes (confirmed 2026-06-15) — shut both to isolate each end, then
     click-disconnect to drop the canister for service without draining
@@ -132,13 +134,13 @@ All Shelly-native, one app, no Home Assistant. Ordered 2026-06-14, installed
 - CO2 diffuser: back-right corner (hidden behind plants)
 - **Airstone 1**: right-side wall, halfway along (between back-right
   CO2 and front-right dead corner)
-- **Flow as of 2026-12-16**: outflow and inflow both back right, outflow
-  aimed slightly at the glass (see Filter). Water probably short-circuits
-  from one pipe to the other, leaving the rest of the tank calm. The two
-  cyanobacteria spots (see Plants) are the likely settling points.
-  Suggested, not yet done: turn the outflow to point left along the back
-  wall so the water has to travel round the tank to get back to the
-  inflow.
+- **Flow as of 2026-12-16**: outflow and inflow both back right; outflow
+  now aimed left, diagonally across the tank (see Filter). Until that
+  evening it pointed at the nearby glass, so water probably looped from
+  one pipe to the other and left the rest of the tank calm; the two
+  cyanobacteria spots (see Plants) were the likely settling points.
+  Still to see: whether those spots stay clean, and whether Roy is
+  comfortable with the new direction.
 - The front-right corner was a dead zone in May-June 2026 and was logged
   as resolved on 2026-06-15 with the pipes centred on the back wall.
 
