@@ -12,11 +12,11 @@ the journal records the completion.
         maintenance dose (2026-12-16: ~5 ppm a day after 2 ml; uptake
         ~6-8 ppm/day; then 50% change + 2 ml, est. ~15 ppm). Try 1 ml a
         day from 2026-12-17. Aim to sit at 10-20. Log each reading.
-  - [ ] Smell test + finger-smear test on a clump, and note **where in
-        the tank** the mat grows.
+  - [ ] Smell test + finger-smear test on a clump, if it comes back.
   - [ ] **Watch for regrowth.** All visible sludge was siphoned out
-        2026-12-16, so anything that appears is new. Note when and where
-        it first shows; a photo helps.
+        2026-12-16, so anything that appears is new. Check the two usual
+        spots (see `tank.md`, hairgrass) and note when it first shows; a
+        photo helps.
   - [ ] **Buy a phosphate test.** If PO4 reads ~0, add Easy-Life Fosfo.
   - [ ] **Review ~2026-12-28**: if the mat is still returning, run the
         blackout.

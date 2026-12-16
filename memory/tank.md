@@ -14,8 +14,9 @@
 
 ## Plants
 - Hairgrass carpet (dense). **Recurring cyanobacteria mat diagnosed
-  2026-12-14; all visible growth siphoned out 2026-12-16** — location in
-  the tank not recorded; see
+  2026-12-14; all visible growth siphoned out 2026-12-16.** It always
+  grows in the same two spots: **front, middle-right** and **rear,
+  middle-left**. See
   `knowledge.md` "Cyanobacteria and nitrogen". (Shrimplet hiding spot if
   babies ever return — no carpet siphoning then.)
 - **Sword plant REMOVED 2026-08-02** — had overgrown the tank. Uprooting it
