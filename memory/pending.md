@@ -10,8 +10,8 @@ the journal records the completion.
       `parameters.md` "Fertilisation".
   - [ ] **Keep testing NO3 daily for a few more days** to pin down the
         maintenance dose (2026-12-16: ~5 ppm a day after 2 ml; uptake
-        ~6-8 ppm/day). Aim to sit at 10-20. Log each reading.
-  - [ ] Start ProFito at 0.5 ml/week.
+        ~6-8 ppm/day; then 50% change + 2 ml, est. ~15 ppm). Try 1 ml a
+        day from 2026-12-17. Aim to sit at 10-20. Log each reading.
   - [ ] Smell test + finger-smear test on a clump, and note **where in
         the tank** the mat grows.
   - [ ] Siphon the mat out properly (no stirring) and trim the matted
@@ -44,8 +44,7 @@ see "Longer-term projects".)
       tank + tap, pH, KH**. Log rows to `measurements.csv`. GH still
       untestable (dead reagent). The original worry was nitrate climbing
       with a daily-fed fish; it is the opposite — the plants strip it to
-      zero. Last *recorded* water change: 2026-11-09 (later ones not
-      logged).
+      zero. Last water change: 2026-12-16 (~50%).
 - [ ] **Convert this repo to a kyyn knowledge base** (decided 2026-12-14;
       Tom is doing it locally in Claude Code, where `kyyn-v2` runs — the
       cloud session's network blocks the Nix caches). Sketch, to adjust

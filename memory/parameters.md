@@ -21,7 +21,9 @@ then refresh the latest-reading line below.
 **Latest**: 2026-12-16 — **NO3 ~5 ppm** (about halfway between the 0 and
 10 steps), a day after a 2 ml Nitro dose. First reading to hold above
 zero overnight. Trend: 0 (2026-12-14) → ~1-2 (2026-12-15) → ~5
-(2026-12-16). NO2 0 and NH3 ~0 on 2026-12-14. TDS, pH and KH not measured
+(2026-12-16). After that reading: ~50% water change, 2 ml Nitro and the
+first 0.5 ml ProFito, so an estimated ~15 ppm. NO2 0 and NH3 ~0 on
+2026-12-14. TDS, pH and KH not measured
 since June.
 
 **Last solid numbers for the rest (all June 2026 — stale, retest due, see
@@ -71,8 +73,8 @@ of actual water.
   running; let the test set the rate, not the calendar.
 - **Easy-Life ProFito** (trace elements + iron, no nitrate or phosphate;
   label says crustacean-safe). Full dose 10 ml per 100 L weekly =
-  **~1.7 ml/week**. Start at 0.5 ml/week, reach full dose within a couple
-  of weeks.
+  **~1.7 ml/week**. Started 2026-12-16 at 0.5 ml/week (next 2026-12-23);
+  reach full dose within a couple of weeks.
 - **Phosphate**: not dosed. Test first (see Targets).
 - Both nudge TDS up a little. That is expected and is not a water-change
   trigger.
